@@ -11,6 +11,39 @@ title: reading
 
 ## 2026
 
+**title**\\
+<span class="grey-text">auth \| 2026-0x-x</span>
+
+**Helle & Death** 🐻\\
+<span class="grey-text">Oskar Jensen \| 2026-11-19</span>
+
+**Yesteryear**\\
+<span class="grey-text">Caro Claire Burke \| 2026-11-03</span>
+
+**The Man Who Died Twice**\\
+<span class="grey-text">Richard Osman \| 2026-10-28</span>
+
+**Orbital**\\
+<span class="grey-text">Samantha Harvey \| 2026-10-26</span>
+
+**Theo of Golden**\\
+<span class="grey-text">Allen Levi \| 2026-10-25</span>
+
+**The Golden Notebook**\\
+<span class="grey-text">Doris Lessing \| 2026-09-23</span>
+
+**The Unknown**\\
+<span class="grey-text">Riley Sager \| 2026-09-16</span>
+
+**A Plagued Sea**\\
+<span class="grey-text">Kim Bo-Young \| 2026-08-23</span>
+
+**The Track of the Cat**\\
+<span class="grey-text">Nevada Barr \| 2026-07-28</span>
+
+**The Devil in the Dark Water**\\
+<span class="grey-text">Stuart Turton \| 2026-07-18</span>
+
 **The Correspondent**\\
 <span class="grey-text">Virginia Evans \| 2026-06-29</span>
 
